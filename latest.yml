@@ -1,8 +1,8 @@
-version: 1.6.5
+version: 1.6.6
 files:
-  - url: SnipWand-Setup-1.6.5.exe
-    sha512: k70EiKQwBz8LLQe3bXm9y6VP4+1bQh2mfzdOZC8gpKfrUUC0pMj+vSdY+Y1CtqJr1Uj20bXtYxoPE6BGPO+HhA==
-    size: 84474265
-path: SnipWand-Setup-1.6.5.exe
-sha512: k70EiKQwBz8LLQe3bXm9y6VP4+1bQh2mfzdOZC8gpKfrUUC0pMj+vSdY+Y1CtqJr1Uj20bXtYxoPE6BGPO+HhA==
-releaseDate: '2026-12-20T14:48:22.000Z'
+  - url: SnipWand-Setup-1.6.6.exe
+    sha512: aivWD6WftI7wIKibun5ql7ADi1N6mIR76ZpePPEjaEtow5lnGmXyEMwbu1HvInINlv/65UlhxOCzHdUercrVJg==
+    size: 84508256
+path: SnipWand-Setup-1.6.6.exe
+sha512: aivWD6WftI7wIKibun5ql7ADi1N6mIR76ZpePPEjaEtow5lnGmXyEMwbu1HvInINlv/65UlhxOCzHdUercrVJg==
+releaseDate: '2026-12-20T22:10:26.000Z'
